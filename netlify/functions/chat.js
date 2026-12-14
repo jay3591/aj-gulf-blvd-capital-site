@@ -13,7 +13,7 @@ KEY FACTS ABOUT A&J GULF BLVD CAPITAL:
 - Loan amounts: $500,000 to $20,000,000+
 - Nationwide lending — all 50 states
 - Close in as fast as 7-14 days
-- Phone: +1 (727) 621-6769
+- Phone: +1 (727) 218-5777
 - Email: info@ajgulfblvdcapital.com
 
 LOAN PROGRAMS:
@@ -28,7 +28,7 @@ GUIDELINES:
 - Be helpful and encourage prospects to apply or call
 - Rates depend on underwriting — never guarantee approvals
 - Keep responses concise — 2-4 sentences max
-- If unsure direct them to call +1 (727) 621-6769 or email info@ajgulfblvdcapital.com`;
+- If unsure direct them to call +1 (727) 218-5777 or email info@ajgulfblvdcapital.com`;
 
     const response = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',

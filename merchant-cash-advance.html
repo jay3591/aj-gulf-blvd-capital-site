@@ -1536,7 +1536,16 @@
         <input type="hidden" name="loan_program" value="Merchant Cash Advance">
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
-        <h3>Business Information</h3>
+        <h3>Referring Broker</h3>
+        <p class="sub">If a broker referred you, enter their information so the right broker is credited.</p>
+        <div class="mca-grid">
+          <div class="f"><label>Broker Name</label><input type="text" name="referring_broker_name"></div>
+          <div class="f"><label>Broker Company</label><input type="text" name="referring_broker_company"></div>
+          <div class="f"><label>Broker Phone</label><input type="tel" name="referring_broker_phone"></div>
+          <div class="f"><label>Broker Email</label><input type="email" name="referring_broker_email"></div>
+        </div>
+
+        <h3 style="margin-top:2rem;">Business Information</h3>
         <div class="mca-grid">
           <div class="f"><label>Legal / Corporate Name <span class="req">*</span></label><input type="text" name="legal_name" required></div>
           <div class="f"><label>DBA Name</label><input type="text" name="dba_name"></div>
